@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WellNest helps students and busy people organize reminders, appointments, and daily health habits in one place.">
+  <title>Home | WellNest — Your Health Routine, Organized</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION (Ordered to match page flow) -->
+  <header>
+    <div class="nav">
+      <a href="#home" class="brand">
+        <span class="logo">
+          <img src="Wellnestlogo.png" alt="WellNest logo" onerror="this.parentElement.classList.add('fallback-only');this.parentElement.textContent='W'">
+        </span>
+        <span>Well<b>Nest</b></span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#problem">Why WellNest</a>
+        <a href="#products">Products &amp; Services</a>
+        <a href="#promo-video">Promo Video</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#cta" class="btn btn-primary">Get Started ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME: Business name, logo, tagline, and introduction -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="label">Your health routine, organized.</span>
+          <h1>Healthy habits matter <em>every single day.</em></h1>
+          <p class="lead">WellNest is a digital health and wellness assistant that brings your medication reminders, clinic appointments, and daily habits into one simple platform.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Explore Offerings ↗</a>
+            <a href="#problem" class="btn btn-ghost">Why it matters ↓</a>
+            <a href="#promo-video" class="btn btn-ghost">▶ Watch the 1-minute overview</a>
+          </div>
+          <p class="note">Supports SDG 3: Good Health &amp; Well-Being. Built for students and communities in Panabo City.</p>
+        </div>
+        <div class="phones">
+          <img src="Wdsh.png" alt="WellNest main dashboard screen">
+          <img src="PremDsh.png" alt="WellNest premium dashboard screen">
+        </div>
+      </div>
+      <div class="ticker" aria-hidden="true"><span>WellNest — Your Health Routine, Organized. &nbsp;•&nbsp; Reminders &nbsp;•&nbsp; Appointments &nbsp;•&nbsp; Health Hub &nbsp;•&nbsp; Progress Tracker &nbsp;•&nbsp; School Wellness &nbsp;•&nbsp; Health Contacts</span></div>
+    </section>
+
+    <!-- 2. PROBLEM & SOLUTION -->
+    <section id="problem">
+      <div class="wrap">
+        <span class="label">01 / Why WellNest matters</span>
+        <h2>Staying healthy can be <em>harder than it looks.</em></h2>
+        <p class="lead">Between classes, work, and family, small health tasks slip through the cracks.</p>
+        <div class="challenges">
+          <article class="challenge"><div class="num">01</div><h3>Forgotten reminders</h3><p>Students and busy people often miss medications, appointments, and daily wellness tasks.</p></article>
+          <article class="challenge"><div class="num">02</div><h3>Scattered records</h3><p>Health information is spread across notes, chats, and papers, so it is hard to find when it matters most.</p></article>
+          <article class="challenge"><div class="num">03</div><h3>Unreliable information</h3><p>It is difficult to tell which health tips come from trusted, certified sources.</p></article>
+        </div>
+        <div class="callout"><strong>That is where WellNest comes in.</strong> One simple app to organize health activities, receive timely reminders, and learn from certified health sources.</div>
+      </div>
+    </section>
+
+    <!-- 3. PRODUCTS OR SERVICES -->
+    <section class="alt" id="products">
+      <div class="wrap">
+        <span class="label">02 / Products &amp; Services</span>
+        <h2>One platform. Two audiences. <em>One calmer routine.</em></h2>
+        <p class="lead">WellNest serves individuals who want an organized day and schools that want to promote wellness on campus.</p>
+        <div class="roles">
+          <article class="role">
+            <h3>For Students &amp; Individuals</h3>
+            <ul><li>Daily checklist and hydration routine</li><li>Medication and appointment reminders</li><li>Progress streaks and wellness goals</li></ul>
+            <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+          </article>
+          <article class="role">
+            <h3>For Schools &amp; Communities</h3>
+            <ul><li>School wellness dashboard</li><li>Health campaigns and wellness drives</li><li>Educational content from verified sources</li></ul>
+            <a href="#contact" class="btn btn-ghost">Partner With Us</a>
+          </article>
+        </div>
+
+        <div class="features">
+          <article class="feature"><span>01</span><h3>Wellness Dashboard</h3><p>Tasks, hydration, and routines in one view.</p></article>
+          <article class="feature"><span>02</span><h3>Health Reminders</h3><p>Timely alerts for activities, medication, and water.</p></article>
+          <article class="feature"><span>03</span><h3>Appointment Organization</h3><p>Manage clinic visits and check-ups with notifications.</p></article>
+          <article class="feature"><span>04</span><h3>Health Information Hub</h3><p>Easy-to-read materials from trustworthy sources.</p></article>
+          <article class="feature"><span>05</span><h3>Wellness Goals</h3><p>Set targets for activity, daylight, and sleep.</p></article>
+          <article class="feature"><span>06</span><h3>Progress Tracker</h3><p>See your history and monthly streaks.</p></article>
+          <article class="feature"><span>07</span><h3>School Dashboards</h3><p>Campus campaigns, drives, and education.</p></article>
+          <article class="feature"><span>08</span><h3>Health Contacts</h3><p>Emergency numbers, doctors, and clinic hotlines.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ONE-MINUTE PROMOTIONAL VIDEO -->
+    <section class="video-sec" id="promo-video">
+      <div class="wrap video-grid">
+        <div>
+          <span class="label">03 / One-Minute Promotional Video</span>
+          <h2>A closer look at <em>your calmer routine.</em></h2>
+          <p class="lead">See how reminders, clinic schedules, and wellness streaks work together.</p>
+          <ol class="steps">
+            <li><b>01</b>Plan your day</li>
+            <li><b>02</b>Never miss a reminder</li>
+            <li><b>03</b>Learn from verified sources</li>
+          </ol>
+        </div>
+        <div class="player">
+          <video controls playsinline preload="metadata">
+            <source src="Wellnest.mp4" type="video/mp4">
+            Your browser does not support HTML video. <a href="Wellnest.mp4">Download the video</a>.
+          </video>
+          <p><strong>WellNest in 60 seconds</strong> — official promotional video</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT US: Background, mission, vision, and team -->
+    <section id="about">
+      <div class="wrap">
+        <span class="label">04 / About Us</span>
+        <h2>Created by <em>the WellNest team.</em></h2>
+        <div class="about-grid">
+          <article class="card"><h3>Business Background</h3><p>Many students and busy people forget appointments, medications, and daily wellness tasks. Health records and reliable health information are hard to organize and access when needed most.</p></article>
+          <article class="card green"><h3>The WellNest Solution</h3><p>A simple digital platform for organizing health activities, receiving reliable reminders, and learning from certified health sources.</p></article>
+        </div>
+        <div class="mv">
+          <article class="card"><h3>Our Mission</h3><p>To empower students and communities with accessible, streamlined health routine management aligned with SDG 3.</p></article>
+          <article class="card green"><h3>Our Vision</h3><p>To become the leading regional digital health companion, fostering proactive wellness habits and stress-free routine tracking.</p></article>
+          <article class="card"><h3>Key Objectives</h3><p>Deliver intuitive reminder tools, reliable educational hubs, and school wellness partnerships across Panabo City.</p></article>
+        </div>
+        <div class="team">
+          <article class="member">
+            <div class="avatar">JP<img src="joeren.jpg" alt="Joeren Pollenza" onerror="this.remove()"></div>
+            <div><h3>Joeren Pollenza</h3><small>Founder &amp; Project Lead</small><p>Leads product vision, community outreach, and SDG 3 alignment.</p></div>
+          </article>
+          <article class="member">
+            <div class="avatar">AA<img src="Aaron.png" alt="Aaron Kim S. Añover" onerror="this.remove()"></div>
+            <div><h3>Aaron Kim S. Añover</h3><small>UI/UX &amp; Prototype Designer</small><p>Designs routine dashboards, mobile prototypes, and user flows.</p></div>
+          </article>
+          <article class="member">
+            <div class="avatar">ED<img src="Ervinn.png" alt="Ervin Kent Domen" onerror="this.remove()"></div>
+            <div><h3>Ervin Kent Domen</h3><small>Developer &amp; Health Researcher</small><p>Builds web functionality and curates verified health materials.</p></div>
+          </article>
+        </div>
+        <p class="note"><strong>Disclaimer:</strong> WellNest supports health organization and education. It does not diagnose diseases or replace advice from registered doctors.</p>
+      </div>
+    </section>
+
+    
+    <section class="cta" id="cta">
+      <div class="wrap">
+        <h2>Ready to organize your health routine?</h2>
+        <p>Join our trial user list or student pilot program and be among the first to try WellNest.</p>
+        <a href="#contact" class="btn btn-light">Contact Us to Join ↗</a>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT INFORMATION + SIMPLE FORM -->
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="label">05 / Contact Information</span>
+          <h2>Contact <em>WellNest.</em></h2>
+          <p class="lead">Questions about our services, partnerships, or school wellness campaigns? Reach us here.</p>
+          <div class="details">
+            <a href="mailto:wellnestorg2026@gmail.com"><small>Email</small>wellnestorg2026@gmail.com</a>
+            <a href="tel:+639164230825"><small>Phone</small>+63 916 423 0825</a>
+            <div><small>Location</small>Panabo City, Philippines</div>
+            <a href="https://www.facebook.com/profile.php?id=61596447152680" target="_blank" rel="noopener noreferrer"><small>Facebook</small>Visit our page ↗</a>
+          </div>
+        </div>
+        <form id="inquiry-form">
+          <h3>Send us an inquiry</h3>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Alex Cruz" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="alex@example.com" required>
+          <label for="role">I am a</label>
+          <select id="role" name="role">
+            <option>Student</option>
+            <option>Busy professional / young adult</option>
+            <option>School representative</option>
+            <option>Community partner</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
+          <button type="submit" class="btn btn-primary">Send inquiry</button>
+          <p id="form-msg" role="status" hidden>Inquiry sent! Thank you, we will get back to you soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <strong>WellNest — Your Health Routine, Organized.</strong>
+      <nav aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#problem">Why WellNest</a>
+        <a href="#products">Products &amp; Services</a>
+        <a href="#promo-video">Promo Video</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span>© 2026 WellNest. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    var burger = document.getElementById('burger');
+    var menu = document.getElementById('menu');
+    burger.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open);
+    });
+    menu.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Highlight active navigation link when scrolling or clicking
+    var navLinks = document.querySelectorAll('#menu a');
+    var sections = Array.from(navLinks).map(function (link) {
+      return document.querySelector(link.getAttribute('href'));
+    }).filter(Boolean);
+
+    function updateActiveNav() {
+      var scrollPos = window.scrollY + 140;
+      var currentId = sections[0] ? sections[0].id : '';
+      sections.forEach(function (sec) {
+        if (scrollPos >= sec.offsetTop) {
+          currentId = sec.id;
+        }
+      });
+      navLinks.forEach(function (link) {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+      });
+    }
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
+
+    // Inquiry form: no backend required, so show a confirmation message
+    document.getElementById('inquiry-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('form-msg').hidden = false;
+      this.reset();
+    });
+  </script>
+</body>
+</html>
